@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <script>
+      (function () {
+        var pathname = window.location.pathname;
+        if (pathname !== '/' && !pathname.endsWith('/index.html')) {
+          return;
+        }
+
+        var heroPreload = document.createElement('link');
+        heroPreload.rel = 'preload';
+        heroPreload.as = 'image';
+        heroPreload.href = '/images/hero-01-mobile.jpg';
+        heroPreload.setAttribute(
+          'imagesrcset',
+          '/images/hero-01-mobile.jpg 768w, /images/hero-01-optimized.jpg 1536w'
+        );
+        heroPreload.setAttribute(
+          'imagesizes',
+          '(max-width: 639px) 24rem, (max-width: 1023px) 30rem, (max-width: 1279px) 58rem, (max-width: 1535px) 64rem, 68rem'
+        );
+        heroPreload.setAttribute('fetchpriority', 'high');
+        document.head.appendChild(heroPreload);
+      })();
+    </script>
+    <link rel="dns-prefetch" href="https://fonts.googleapis.com" />
+    <link rel="dns-prefetch" href="https://fonts.gstatic.com" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="preload"
+      as="style"
+      href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600&family=Outfit:wght@400;500;600&display=swap"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600&family=Outfit:wght@400;500;600&display=swap"
+      media="print"
+      onload="this.media='all'"
+    />
+    <noscript>
+      <link
+        rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600&family=Outfit:wght@400;500;600&display=swap"
+      />
+    </noscript>
+    <meta
+      name="description"
+      content="Base setup for a full-stack MERN rental property booking system."
+    />
+    <title>Rental Property Booking System</title>
+    <script type="module" crossorigin src="/assets/index-BG_jzZH1.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/react-vendor-YNNC8_AM.js">
+    <link rel="modulepreload" crossorigin href="/assets/router-BdjuLQqV.js">
+    <link rel="stylesheet" crossorigin href="/assets/index-Dk2nu7sJ.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>

@@ -1,0 +1,22 @@
+
+> client@1.0.0 dev
+> vite --host 127.0.0.1
+
+Port 5173 is in use, trying another one...
+
+  [32m[1mVITE[22m v5.4.21[39m  [2mready in [0m[1m723[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:  [2m10:46:30 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/sections/LuxuryHeroSection.jsx, /src/index.css[22m
+[2m10:51:25 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/sections/LuxuryHeroSection.jsx, /src/index.css[22m
+[2m10:57:29 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/sections/LuxuryHeroSection.jsx, /src/index.css[22m
+[2m11:00:20 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/sections/LuxuryHeroSection.jsx, /src/index.css[22m
+[2m11:04:43 PM[22m [36m[1m[vite][22m[[2m11:04:43 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/sections/[2m11:09:14 PM[22m [36m[1m[vite][22m[[2m11:09:14 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/sections/[2m11:15:09 PM[22m [36m[1m[vite][22m[[2m11:15:09 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/s[2m11:15:39 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m11:15:39 PM[22m [36m[1m[vite][22m[39m [2m11:20:17 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/index.css, /src/pages/HomePage.jsx[22m
+[2m11:25:17 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/index.css, /src/pages/HomePage.jsx[22m
+[2m11:47:58 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/sections/LuxuryHeroSection.jsx, /[2m11:47:58 PM[22[2m12:06:04 AM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/sections/LuxuryHeroSection.jsx, /[2m12:06:04 AM[22[2m12:15:07 AM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/index.css, /src/pages/HomePage.jsx[22m
+[2m12:19:24 AM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/index.css, /src/pages/HomePage.jsx[22m
+[2m12:24:34 AM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/index.css, /src/pages/HomePage.jsx[22m
+[2m12:35:41 AM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/components/sections/AboutInstagramThemeSection.jsx[22m
+[2m12:44:15 AM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/components/sections/AboutInstagramThemeSection.jsx[22m
+[2m1:06:04 AM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/layout/LuxuryNavbar.jsx, /src/index.css[22m
+ctions/AboutInstagramThemeSection.jsx[22m
+[2m1:06:04 AM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/layout/LuxuryNavbar.jsx, /src/index.css[22m
